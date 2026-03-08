@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Digital App Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Digital App Store</h1>
+<p>Download aplikasi premium</p>
+</header>
+
+<div class="container">
+
+<div class="app-card">
+<h2>Antivirus Mini Pro</h2>
+<p>Antivirus ringan untuk Windows</p>
+<h3>Rp 50.000</h3>
+
+<button onclick="beliApp('apps/antivirus.zip')">
+Beli & Download
+</button>
+</div>
+
+
+<div class="app-card">
+<h2>POS Kasir Pro</h2>
+<p>Aplikasi kasir lengkap</p>
+<h3>Rp 75.000</h3>
+
+<button onclick="beliApp('apps/kasir.zip')">
+Beli & Download
+</button>
+</div>
+
+</div>
+
+
+<!-- POPUP PEMBAYARAN -->
+
+<div id="popup" class="popup">
+
+<div class="popup-content">
+
+<h2>Pembayaran</h2>
+
+<p>Silakan transfer ke rekening berikut:</p>
+
+<div class="rekening">
+Bank BCA<br>
+1234567890<br>
+A/N MOH. HILMY
+</div>
+
+<p>Upload bukti transfer:</p>
+
+<input type="file" id="bukti">
+
+<br><br>
+
+<button onclick="uploadBukti()">Kirim Bukti</button>
+
+<br><br>
+
+<a id="downloadBtn" class="download-btn" style="display:none">
+Download Aplikasi
+</a>
+
+<br><br>
+
+<button onclick="tutupPopup()">Tutup</button>
+
+</div>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
